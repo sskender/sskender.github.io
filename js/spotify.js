@@ -13,10 +13,18 @@ document.addEventListener("DOMContentLoaded", () => {
             if (data.is_playing) {
                 songTitle.textContent = data.title;
                 artistName.textContent = data.author;
+                spotifyBadge.setAttribute("aria-label", "Open in Spotify");
                 spotifyBadge.style.display = "flex";
                 spotifyBadge.title = `Listening to: ${data.title} by ${data.author}`;
+
+                if (data.link) {
+                    spotifyBadge.href = data.link;
+                } else {
+                    spotifyBadge.removeAttribute("href");
+                }
             } else {
                 spotifyBadge.style.display = "none";
+                spotifyBadge.removeAttribute("href");
             }
         } catch (error) {
             spotifyBadge.style.display = "none";

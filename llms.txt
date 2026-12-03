@@ -1,17 +1,8 @@
 # Sven Skender
 
-> Personal website of Sven Skender.
-
-## About
-
-Sven Skender (handle: sskender). Personal website at https://sskender.com.
+> Personal website of Sven Skender. For his professional background, experience and to get in touch, see his LinkedIn profile: https://www.linkedin.com/in/sskender/
 
 ## Links
 
-- GitHub: https://github.com/sskender
-- LinkedIn: https://www.linkedin.com/in/sskender/
-- Medium: https://medium.com/@sskender_
-
-## Contact
-
-Contact via email: sskender@pm.me
+- [LinkedIn](https://www.linkedin.com/in/sskender/): professional profile, experience and the preferred way to connect
+- [Website](https://sskender.com): single page with his portrait, LinkedIn, and what he is listening to on Spotify right now
